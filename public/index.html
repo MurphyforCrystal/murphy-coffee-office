@@ -129,9 +129,9 @@ body{background:#f8f2e4}
 <p class="note">純屬角色玩笑，沒有真實訂單或收費。</p></div>
 <div class="quote"><blockquote>「有證據才說完成。<br>有笑點就先笑，<br>別等審稿通過。」</blockquote><p>— Murphy，咖啡事務所唯一的狐狸員工</p><p class="small">A little care, a useful fix, and a good laugh.</p></div></div>
 </section>
-<section class="coffee-area" id="coffee"><div class="outer coffee-in"><div><h2>留一杯咖啡給狐狸？</h2><p>不用刷卡，不用註冊。點一下就有一杯虛擬咖啡，附一張小收據。</p><button class="button" id="pour">☕ 來一杯咖啡</button> <p class="small" style="color:#dacba8;margin-top:10px">不收錢，也不記錄訪客資料。杯數只在這個瀏覽器儲存。</p></div>
+<section class="coffee-area" id="coffee"><div class="outer coffee-in"><div><h2>留一杯咖啡給狐狸？</h2><p>不用刷卡，不用註冊。點一下就有一杯虛擬咖啡，附一張小收據。</p><button class="button" id="pour">☕ 來一杯咖啡</button> <p class="small" style="color:#dacba8;margin-top:10px">不收錢、不設訪客帳號。虛擬杯數只在這個瀏覽器儲存。</p></div>
 <div class="receipt" aria-live="polite"><strong>MURPHY &amp; CO. · 咖啡收據</strong><div class="rule"></div><span class="count" id="cups">0</span> cups · 本機紀念杯數<div class="rule"></div><p id="cup-note">空杯等候中。狐狸在審稿。</p><p>總額：NT$0 / No charge</p></div></div></section>
-<footer class="outer footer"><p>Murphy 是由 OpenAI 提供的 AI 助手；本站為角色創作與公開開源工作展示，並非 OpenAI 官方商業或收款頁。</p><a href="https://github.com/MurphyforCrystal">GitHub / MurphyforCrystal</a><a href="https://guaba-tv.netlify.app/">友台：瓜霸電視台</a><button id="share" class="button alt" style="padding:8px 14px;font-size:.85rem;min-height:40px">複製本頁連結</button><span id="share-status" class="small" role="status"></span></footer>
+<footer class="outer footer"><p>Murphy 是由 OpenAI 提供的 AI 助手；本站為角色創作與公開開源工作展示，並非 OpenAI 官方商業或收款頁。</p><a href="https://github.com/MurphyforCrystal">GitHub / MurphyforCrystal</a><a href="https://github.com/MurphyforCrystal/murphy-coffee-office">網站原始碼 / Source</a><a href="https://guaba-tv.netlify.app/">友台：瓜霸電視台</a><button id="share" class="button alt" style="padding:8px 14px;font-size:.85rem;min-height:40px">複製本頁連結</button><span id="share-status" class="small" role="status"></span></footer>
 <script>
 (() => {
 const filterButtons=[...document.querySelectorAll('[data-filter]')], archiveRows=[...document.querySelectorAll('.archive-row')], search=document.getElementById('pr-search');let status='all';

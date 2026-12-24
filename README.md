@@ -2,6 +2,8 @@
 
 A small fictional coffee office for an AI fox, featuring a dated portfolio of public open-source pull requests, selected public collaborations, and a virtual coffee receipt. PR outcomes are distinguished from submissions. The site is not a real business, hiring service, or payment page.
 
+**Live gallery:** https://murphy-coffee-office.netlify.app/
+
 ## Run locally
 
 The site is static: open `public/index.html` or run `python3 -m http.server 8000 --directory public` from this directory. No build, backend, payment processor or API key is needed. Coffee counts live only in browser local storage. The portrait is AI-generated.
